@@ -1,0 +1,47 @@
+   🔍 1. Compréhension du TP
+
+Tu dois créer un formulaire d’inscription avec 5 champs :
+Champ
+	
+Règles de validation
+Nom
+	
+Obligatoire, ≥ 3 caractères
+Prénom
+	
+Obligatoire, ≥ 2 caractères
+Email
+	
+Obligatoire, format valide (ex: toto@example.com)
+Mot de passe
+	
+Obligatoire, ≥ 8 caractères, avec au moins :<br> • 1 majuscule<br> • 1 minuscule<br> • 1 chiffre
+Âge
+	
+Obligatoire, nombre entier entre 18 et 99
+
+Lorsque l’utilisateur clique sur Envoyer :
+
+    Si toutes les règles sont OK → le formulaire est envoyé.
+    Sinon → empêcher l’envoi (preventDefault()) et afficher des messages d’erreur sous chaque champ invalide.
+   
+   🧪 4. Explication des regex
+
+    Email : /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+        Au moins un caractère avant @, un @, un domaine, un point, et une extension.
+    Mot de passe : /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}$/
+        (?=.*[a-z]) → au moins une minuscule  
+        (?=.*[A-Z]) → au moins une majuscule  
+        (?=.*\d) → au moins un chiffre  
+        .{8,} → au moins 8 caractères au total
+
+✅ 5. Résultat attendu
+
+    Si tout est bon → le formulaire est soumis (ou redirigé selon ton backend).
+    Sinon → messages d’erreur apparaissent, et rien ne s’envoie.
+   
+   
+    Si tout est bon → le formulaire est soumis (ou redirigé selon ton backend).
+    Sinon → messages d’erreur apparaissent, et rien ne s’envoie.
+    
+        
